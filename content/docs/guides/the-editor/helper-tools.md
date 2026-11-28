@@ -23,11 +23,17 @@ seo:
 ---
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
+
 * The Visibility tab lets you hide the editor interface.
 * The Grid tab gives you the ability to modify the grid size.
 * The View tab shows options for changing what visuals are shown.
 * The Helper tab enables the use of auxiliary tools to speed up creation.
 
+
+{{< /callout >}}
+
+{{< callout context="caution" title="Note:" icon="outline/info-circle" >}}
+This guide is for Geometry Dash version 2.209 and onwards. If you are using a version before 2.209, the information in this guide will not match with your version.
 {{< /callout >}}
 
 # 1. Visibility Tab
@@ -125,6 +131,8 @@ The list of options here is:
 * **Unlock Layers:** Unlocks every locked layer at once.
 * **Reset Unused:** Resets every color channel that is not targeting an object to white. (Unused color channels)
 * **Uncheck Portals:** Removes the lines that mark a game mode portal’s border when you enable the "Preview" option in the edit group.
+
+*If you are on GD version 2.208 or before, Distribute X and Y are called Align X and Y, and are located in the pause menu.*
 
 Here is a video showcasing the Helper tab:
 
