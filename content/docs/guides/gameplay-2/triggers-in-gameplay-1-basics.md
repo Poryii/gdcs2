@@ -14,11 +14,13 @@ tags:
 
 
 
+
 * Many triggers can be used to enhance gameplay or add on to it
 * Shake triggers can add intensity, and Move and Pulse Triggers may enhance song representation or note representation.
 * Camera Triggers can make timings more readable, clear, and used in other ways to enhance gameplay
 * Toggle orbs can create fun gimmicks, making gameplay more interesting
 * Effects such as shaders and gradients can enhance the intensity or theme of the gameplay
+
 
 
 
@@ -28,19 +30,23 @@ Beyond just making your gameplay feel nice and enjoyable, triggers can give you 
 
 # 1. Essentials (Move, Toggle, etc.)
 
-Essential triggers, such as Move triggers, Toggle triggers, Keyframes, or even Teleport triggers (add emojis if possible) can be essential in your gameplay depending on what you want to do. For example, you can make a cool gimmick where objects move to the beat .
+Essential triggers, such as Move triggers, Toggle triggers, Keyframes, or even Teleport triggers (add emojis if possible) can be essential in your gameplay depending on what you want to do. 
+
+## Move Triggers
+
+Move triggers are the easiest and most basic manipulation trigger to use. At their core, they simply just 
 
 Here is an example in the level Falling Up by KrmaL, which features spikes that move with the beat, rather than utilizing a standard pulse trigger instead.
 
 {{< youtube gHHqPIvZXeM >}}
 
- Keyframes, on the other hand, allow you to do things like curved dash orbs, or even make custom movements that a normal Move Trigger couldn't give you. 
+Unlike a standard Move trigger, (which can feel stiff and make it so you have to use multiple for object manipulation) Keyframes let you build custom paths that feel more smooth, whilst also being more visually easier to understand. If you don't know how to use keyframes, you can read the guide [here. ](https://www.gdcreatorschool.com/docs/guides/triggers-1/keyframes/)Although it does take longer to set up, the upside is that you aren't limited to just straight lines or simple movements. you can make a custom curved object that affects gameplay, or build different gimmicks with them too. Examples include curved dash orbs, custom moving blocks that may enhance song rep, and manipulating the player's movements in a dynamic way.
 
-{{< youtube 6tNfwuBBEdw >}}
+A good high quality example of player manipulation with keyframes in Snowdrift's part in Those Who Grow, at the dual part.
+
+{{< youtube id="6tNfwuBBEdw" start="14" >}}
 
 note: this also includes area triggers, blah blah (maybe have this here?! idk)
-
-
 
 move trigger or shilike that maybe even keyframe for better movement + teleport i think, also yap about mechanics or sum shi idk for toggle orbs
 
