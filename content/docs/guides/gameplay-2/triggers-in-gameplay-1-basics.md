@@ -40,6 +40,10 @@ Here is an example in the level Falling Up by KrmaL, which features spikes that 
 
 {{< youtube gHHqPIvZXeM >}}
 
+## Object/Player Manipulation
+
+
+
 Unlike a standard Move trigger, (which can feel stiff and make it so you have to use multiple for object manipulation) Keyframes let you build custom paths that feel more smooth, whilst also being more visually easier to understand. If you don't know how to use keyframes, you can read the guide [here. ](https://www.gdcreatorschool.com/docs/guides/triggers-1/keyframes/)Although it does take longer to set up, the upside is that you aren't limited to just straight lines or simple movements. you can make a custom curved object that affects gameplay, or build different gimmicks with them too. Examples include curved dash orbs, custom moving blocks that may enhance song rep, and manipulating the player's movements in a dynamic way.
 
 A good high quality example of player manipulation with keyframes in Snowdrift's part in Those Who Grow, at the dual part.
